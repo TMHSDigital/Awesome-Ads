@@ -70,6 +70,17 @@ High-quality templates and design tools speed up ad production without requiring
 - **Record a decision:** Mark each candidate as held, needing revision, approved for a named use, or rejected, with a specific reason.
 - **Recheck every format:** A crop can hide a changed label or cut through a handle. Keep rejected versions out of the final delivery folder.
 
+### Review a Facebook Feed Mockup
+
+Build a feed mockup before campaign setup so someone can review the image, main
+copy, headline, and CTA together. Ask the reviewer to identify the offer and next
+step from the mockup alone. If they miss either, revise the copy or image before
+creating the ad. Save the reviewed PNG with the version of the creative it uses.
+
+The [Digital Scholar Facebook Ads Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) provides a free browser editor with PNG export.
+Use the placement preview in Meta Ads Manager to confirm how the final ad appears
+where it will run.
+
 ### Mobile Optimization
 
 - **Responsive design:** Check every size the platform actually serves.
